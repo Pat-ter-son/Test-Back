@@ -15,9 +15,9 @@ return new class extends Migration
         Schema::create('projects', function (Blueprint $table) {
             $table->uuid('id')->primary();
             $table->string('name');
-            $table->timestamp('start_date');
-            $table->timestamp('estimated_end_date');
-            $table->timestamp('end_date');
+            $table->dateTime('start_date');
+            $table->dateTime('estimated_end_date');
+            $table->dateTime('end_date');
             $table->string('comment')->nullable();
             $table->foreignIdFor(Offer::class);
             $table->timestamps();

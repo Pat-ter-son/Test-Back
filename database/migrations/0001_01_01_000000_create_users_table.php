@@ -21,7 +21,7 @@ return new class extends Migration
             $table->string('login')->unique();
             $table->string('password');
             $table->double('commission')->nullable();
-            $table->timestamp('hired_year');
+            $table->dateTime('hired_year');
             $table->boolean('has_change_password')->default(false);
             $table->rememberToken()->nullable();
             $table->timestamps();
