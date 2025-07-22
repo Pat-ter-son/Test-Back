@@ -14,4 +14,9 @@ class Slip extends Model
         'date',
         'address',
     ];
+
+    public function slipType()
+    {
+        return $this->belongsTo(SlipType::class);
+    }
 }

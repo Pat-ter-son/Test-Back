@@ -27,4 +27,11 @@ class Order extends Model
     {
         return $this->belongsTo(Client::class);
     }
+
+    public function articles()
+    {
+        return $this->belongsToMany(Article::class, 'article_order')
+            ->withPivot('id', 'quantity')
+            ->withTimestamps();
+    }
 }

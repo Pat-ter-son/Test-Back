@@ -8,4 +8,11 @@ use Illuminate\Database\Eloquent\Model;
 class Enterprise extends Model
 {
     use HasUuids;
+    protected $fillable = [
+        'name',
+        'email',
+        'phone',
+        'address',
+    ];
+
 }

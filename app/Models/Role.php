@@ -8,4 +8,8 @@ use Illuminate\Database\Eloquent\Model;
 class Role extends Model
 {
     use HasUuids;
+    protected $fillable =[
+       'label',
+       'description',
+    ];
 }

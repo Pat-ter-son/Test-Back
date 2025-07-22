@@ -20,6 +20,8 @@ return new class extends Migration
             $table->timestamp('email_verified_at')->nullable();
             $table->string('login')->unique();
             $table->string('password');
+            $table->double('commission')->nullable();
+            $table->timestamp('hired_year');
             $table->boolean('has_change_password')->default(false);
             $table->rememberToken()->nullable();
             $table->timestamps();
