@@ -11,9 +11,9 @@ class AuthenticationResource extends JsonResource
 	{
 		return [
 			'id' => $this->resource->id,
-			'name' => $this->resource->name,
+			'lastName' => $this->resource->last_name,
+			'firstName' => $this->resource->first_name,
 			'email' => $this->resource->email,
-			'isActive' => $this->resource->is_active,
 			'createdAt' => $this->resource->created_at,
 			'token' => $this->resource->token,
 		];
