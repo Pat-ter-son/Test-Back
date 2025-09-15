@@ -16,16 +16,15 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         User::create([
-            'last_name'=>'admin',
-            'first_name'=>'admin',
-            'phone'=>'90522324',
-            'login'=>'admin',
-            'address'=>'address',
-            'commission'=>0,
-            'hired_year'=>now(),
-            'email'=>'admin@gmail.com',
-            'password'=> Hash::make('password'),
-    ]);
-
+            'last_name' => 'admin',
+            'first_name' => 'admin',
+            'phone' => '90522324',
+            'login' => 'admin',
+            'address' => 'address',
+            'commission' => 0,
+            'hired_year' => now(),
+            'email' => 'admin@gmail.com',
+            'password' => Hash::make('password'),
+        ]);
     }
 }

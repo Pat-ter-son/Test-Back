@@ -18,7 +18,7 @@ return new class extends Migration
             $table->string('phone');
             $table->string('role')->nullable();
 
-            $table->foreignIdFor(Client::class);
+
 
             $table->timestamps();
         });

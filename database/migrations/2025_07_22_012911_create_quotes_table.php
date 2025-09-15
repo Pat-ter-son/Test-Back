@@ -12,15 +12,8 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('quotes', function (Blueprint $table) {
-            $table->uuid('id')->primary();
-            $table->integer('estimated_amount');
-            $table->text('description')->nullable();
-            $table->timestamp('date')->useCurrent();
-
-            $table->foreignIdFor(User::class);
-
-            $table->timestamps();
+        Schema::create('quotes - 2025_07_22_012911_create_quotes_table.php:15', function (Blueprint $table) {
+           
         });
     }
 

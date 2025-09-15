@@ -33,6 +33,7 @@ class AuthController extends Controller
 		 *
 		 * @var User $user
 		 */
+
 		if (!$user = User::query()->firstWhere('email', $request->input('email'))) {
 			return response()->json(['error' => "Identifiants de connexion invalides"], 422);
 		}

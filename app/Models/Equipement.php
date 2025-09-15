@@ -7,14 +7,29 @@ use Illuminate\Database\Eloquent\Model;
 
 class Equipement extends Model
 {
-    use HasUuids;
-    
+
+
     protected $fillable = [
-        'group',
+        'type',
+        'brand',
         'model',
-        'serial_number',
+        'manufacturer',
+        'diagnostic_price',
+        'characteristics',
+        'company_address',
+        'company_city',
+        'company_zipCode',
+        'photo',
         'comment',
-        'registration_date',
+        'ip_address',
+        'role',
+        'serial_number', // Ajouté pour correspondre à la migration
+        'mac_address', // Ajouté pour correspondre à la migration
+        'company_name',
+
+
+
+
     ];
     //
 }

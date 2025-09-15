@@ -8,15 +8,20 @@ use Illuminate\Database\Eloquent\Model;
 
 class Client extends Model
 {
-    use HasFactory, HasUuids;
+    use HasFactory;
 
     protected $fillable = [
+        'type',
         'last_name',
         'first_name',
+        'national_identity_card',
         'email',
-        'phone',
+        'telephone_number',
+        'photo',
+        'address',
         'company_name',
-        'is_archived',
+        'issue',
+        'trade_register'
     ];
 
     public function orders()
